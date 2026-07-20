@@ -1,1 +1,2 @@
 Hello Git; this is my second version commit.
+This line only exists in feature-test branch!
